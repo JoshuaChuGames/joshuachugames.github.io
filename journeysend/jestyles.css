@@ -72,6 +72,7 @@
     border: 1px solid var(--border);
     border-radius: 8px;
     background: var(--bg-light);
+    white-space: nowrap;
 }
 
 .rules-toc h2 {
